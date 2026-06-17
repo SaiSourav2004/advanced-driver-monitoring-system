@@ -145,13 +145,21 @@ Identifies potential mobile phone usage behavior and warns the driver to stay fo
 Detects prolonged eye closure and microsleep events using Eye Aspect Ratio (EAR) and fatigue monitoring metrics.
 
 ---
+## 📊 Results
 
+- Real-time driver monitoring at ~30 FPS
+- Accurate drowsiness and microsleep detection
+- Real-time gaze and head pose estimation
+- Fatigue monitoring using PERCLOS
+- Audio-based warning system
+
+---
 ## ⚙️ Installation
 
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/advanced-driver-monitoring-system.git
+git clone https://github.com/SaiSourav2004/advanced-driver-monitoring-system.git
 cd advanced-driver-monitoring-system
 ```
 
@@ -224,6 +232,16 @@ Real-Time Alerts & Monitoring Dashboard
 * Real-Time Dashboard Analytics
 * Cloud-Based Monitoring System
 * Deployment as a Desktop Application
+
+---
+
+## 🏆 Project Highlights
+
+✔ Built using MediaPipe Face Landmarker
+✔ Real-time facial landmark tracking
+✔ Implemented EAR, MAR and PERCLOS metrics
+✔ Driver state classification system
+✔ End-to-End Computer Vision project
 
 ---
 
