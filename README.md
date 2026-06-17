@@ -237,11 +237,11 @@ Real-Time Alerts & Monitoring Dashboard
 
 ## 🏆 Project Highlights
 
-✔ Built using MediaPipe Face Landmarker
-✔ Real-time facial landmark tracking
-✔ Implemented EAR, MAR and PERCLOS metrics
-✔ Driver state classification system
-✔ End-to-End Computer Vision project
+- Built using MediaPipe Face Landmarker
+- Real-time facial landmark tracking
+- Implemented EAR, MAR, and PERCLOS metrics
+- Driver state classification system
+- End-to-End Computer Vision project
 
 ---
 
